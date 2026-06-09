@@ -1,0 +1,85 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#fff0f5',
+          100: '#ffe0ec',
+          200: '#ffc2d9',
+          300: '#ff94bb',
+          400: '#ff5695',
+          500: '#ff2070',
+          600: '#f00050',
+          700: '#cc0040',
+          800: '#a8003a',
+          900: '#8c0034',
+        },
+        rose: {
+          gold: '#B76E79',
+          light: '#E8C4C4',
+        },
+        gold: {
+          50: '#fffdf0',
+          100: '#fffbd4',
+          200: '#fff5a3',
+          300: '#ffec5c',
+          400: '#ffe025',
+          500: '#f5c518',
+          600: '#d4960c',
+          700: '#b07008',
+          800: '#8e540b',
+          900: '#74440f',
+        },
+        salon: {
+          pink: '#FFB6C1',
+          blush: '#FADADD',
+          cream: '#FFF5F7',
+          rose: '#E8C4C4',
+          gold: '#D4AF37',
+          darkrose: '#B76E79',
+        },
+      },
+      fontFamily: {
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        serif: ['var(--font-playfair)', 'Georgia', 'serif'],
+        display: ['var(--font-playfair)', 'Georgia', 'serif'],
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'salon-gradient': 'linear-gradient(135deg, #fff0f5 0%, #ffe4f0 50%, #ffd6e7 100%)',
+        'gold-gradient': 'linear-gradient(135deg, #D4AF37 0%, #F5E6A3 50%, #D4AF37 100%)',
+        'rose-gradient': 'linear-gradient(135deg, #B76E79 0%, #E8C4C4 50%, #B76E79 100%)',
+        'hero-gradient': 'linear-gradient(135deg, rgba(183,110,121,0.9) 0%, rgba(212,175,55,0.7) 100%)',
+      },
+      boxShadow: {
+        'salon': '0 4px 30px rgba(183,110,121,0.15)',
+        'salon-lg': '0 10px 50px rgba(183,110,121,0.2)',
+        'gold': '0 4px 20px rgba(212,175,55,0.3)',
+        'glass': '0 8px 32px rgba(31, 38, 135, 0.15)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'slide-up': 'slideUp 0.5s ease-out',
+        'slide-in': 'slideIn 0.3s ease-out',
+        'pulse-gold': 'pulseGold 2s infinite',
+        'shimmer': 'shimmer 2s linear infinite',
+        'float': 'float 3s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        slideUp: { '0%': { transform: 'translateY(20px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+        slideIn: { '0%': { transform: 'translateX(-20px)', opacity: '0' }, '100%': { transform: 'translateX(0)', opacity: '1' } },
+        pulseGold: { '0%, 100%': { boxShadow: '0 0 0 0 rgba(212,175,55,0.4)' }, '70%': { boxShadow: '0 0 0 10px rgba(212,175,55,0)' } },
+        shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+      },
+    },
+  },
+  plugins: [],
+};
